@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ba'dal Usr — A Space for Hearts to Heal</title>
+  <link rel="stylesheet" href="style_for_first_page.css">
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <img src="Images/masjid_logo.png" alt="Ba'dal Usr">
+      Ba'dal Usr
+    </div>
+    <div class="nav-links">
+      <a href="#">Reflections</a>
+      <a href="#">Stories</a>
+      <a href="#">Dua</a>
+      <a href="About.html">About</a>
+    </div>
+    <div class="nav-spacer"></div>
+  </nav>
+
+  <!-- ── HERO SECTION (background foto) ── -->
+  <section class="hero">
+    <h1 class="hero-title">Welcome to<br><span>Ba'dal Usr</span></h1>
+    <p class="hero-arabic"> إِنَّ مَعَ الْعُسْرِ يُسْرًا</p>
+    <p class="hero-desc">When life feels heavy, faith becomes your anchor. A place for young Muslims seeking clarity, hope, and purpose through life's trials. Every hardship has meaning. Every believer has hope.</p>
+    <div class="topics">
+      <a href="websiteforbrokenheart.html">🤍 Broken Hearts</a>
+      <a href="karir.html">💼 Karir & Rezeki</a>
+      <a href="mental.html">🧠 Mental & Jiwa</a>
+      <a href="ibadah.html">🕌 Sholat & Ibadah</a>
+    </div>
+  </section>
+
+  <!-- ── CONTENT SECTION (background putih) ── -->
+  <section class="content">
+
+    <!-- Ayat of the Day -->
+    <div class="ayat-card">
+      <span class="section-label">📖 Verse of the Day</span>
+      <p class="ayat-text" id="ayatText"></p>
+      <p class="ayat-source" id="ayatSource"></p>
+    </div>
+
+    <!-- Featured Reflection -->
+    <div class="reflection-card">
+      <div class="reflection-left">
+        <img src="reflection-thumb.jpg" alt="reflection" class="reflection-img" onerror="this.style.background='#e8ede8';this.removeAttribute('src')">
+      </div>
+      <div class="reflection-right">
+        <span class="reflection-label">✦ Featured Reflection</span>
+        <h2 class="reflection-title">Why Does Allah Delay What We Ask For?</h2>
+        <p class="reflection-quote">Sometimes delay is not denial. Allah has a different timeline, and His plans are always better.</p>
+        <span class="reflection-duration">⏱ 5 min read</span>
+        <a href="https://aboutislam.net/reading-islam/finding-peace/remembering-allah/why-is-my-dua-delayed/"
+           target="_blank" class="reflection-btn">Read Reflection →</a>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="ayat.js"></script>
+</body>
+</html>
